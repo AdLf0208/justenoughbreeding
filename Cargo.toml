@@ -1,0 +1,18 @@
+[package]
+# Port of Just Enough Breeding 3.3.1 (Christofmeg/JustEnoughBreeding, MIT).
+# Minecraft Java 1.21.1 NeoForge; the port targets Horizon 26.3 at the pin in
+# horizon-mod.toml. Clean-room Rust rewrite from the mod's behaviour (notes.md);
+# local-only until publishing is approved, publishable under MIT with this source.
+#
+# Cargo's name and version are not the mod's identity: horizon-mod.toml is.
+name = "justenoughbreeding"
+version = "0.1.1"
+edition = "2024"
+license = "MIT"
+description = "Just Enough Breeding for Horizon: a taming recipe viewer page"
+publish = false
+
+[dependencies]
+# The pinned SDK's API crate, fetched into .horizon/sdk/ by any `cargo horizon-mod`
+# command (the launcher builds against its own copy of the same build).
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }

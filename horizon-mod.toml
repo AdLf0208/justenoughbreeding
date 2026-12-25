@@ -1,0 +1,20 @@
+id = "justenoughbreeding"
+name = "Just Enough Breeding"
+version = "0.1.1"
+description = """A port of Just Enough Breeding 3.3.1 (Christofmeg/JustEnoughBreeding, MIT), slice 2: the taming and breeding families as one two-tab Horizon recipe-viewer page on pin ee172b7 / game 26.4.1. The jar is a JEI/REI/EMI plugin that displays breeding information; JEI is not a mod in the Horizon SDK, so the port maps the two first families onto Horizon's own viewer surface: the justenoughbreeding:taming and justenoughbreeding:breeding recipe types and their raw serializers, the three vanilla taming recipes and 26 vanilla breeding recipes carried as data, a Taming tab 0 / Breeding tab 1 panel submitted through panel_recipes while a container screen is open and switched through panel_event, and an operator readout command exposing the parsed page. Not yet ported: temper, transformation, trusting, allay duplication, the JEI/REI/EMI plugin classes themselves (no such surface at the pin)."""
+authors = ["Christofmeg", "AdLf0208"]
+license = "MIT"
+homepage = "https://github.com/Christofmeg/JustEnoughBreeding"
+issues = "https://github.com/Christofmeg/JustEnoughBreeding/issues"
+# A native mod: Rust in src/, compiled by the launcher against the game build [native] pins,
+# beside data/ and assets/. The id is the resource namespace and the only identity.
+api = "0.2"
+# "both" is the installation side, not the hook's: an integrated server belongs to the
+# client installation, so a LAN host or a single-player world needs both.
+side = "both"
+capabilities = ["registries"]
+
+[native]
+game = "26.4.1"
+horizon = "ee172b7b26ebc080a62d0914363e5e3c4de68c84"
+mixins = "4b21053b491513f3991272cca1898e39889de06c"
